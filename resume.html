@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Susmitha Nallaganchu – Resume</title>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --ink: #0f172a;
+            --muted: #475569;
+            --accent: #3b82f6;
+            --chip: #eef2ff;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 24px;
+        }
+
+        .resume {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(2, 8, 23, 0.06);
+        }
+
+        header {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 24px;
+            padding: 28px 28px 12px 28px;
+            background: linear-gradient(180deg, #f1f5f9 0%, #ffffff 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .name h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 0.2px;
+        }
+
+        .name p {
+            margin: 6px 0 0 0;
+            color: var(--muted);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 14px;
+            align-content: center;
+        }
+
+        .contact a,
+        .contact span {
+            color: var(--ink);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            padding: 6px 8px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            justify-content: flex-start;
+            min-height: 36px;
+        }
+
+        .contact a:hover {
+            border-color: var(--accent);
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 0.42fr;
+            gap: 24px;
+            padding: 18px 28px 28px;
+        }
+
+        section {
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            margin: 0 0 10px 0;
+            font-size: 16px;
+            letter-spacing: .3px;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 16px;
+        }
+
+        .overview {
+            font-size: 15px;
+            color: #0b1220;
+        }
+
+        .work .role {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .work .meta {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .work ul {
+            margin: 8px 0 0 18px;
+            padding: 0;
+        }
+
+        .work li {
+            margin: 6px 0;
+        }
+
+        .projects .proj {
+            margin-bottom: 14px;
+        }
+
+        .projects .title {
+            font-weight: 700;
+        }
+
+        .projects .stack {
+            color: var(--muted);
+            font-size: 13px;
+            margin: 2px 0 6px;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: var(--chip);
+            border: 1px solid #c7d2fe;
+            color: #1e293b;
+            padding: 6px 10px;
+            border-radius: 100px;
+            font-size: 13px;
+        }
+
+        .edu .item {
+            margin-bottom: 10px;
+        }
+
+        .edu .school {
+            font-weight: 700;
+        }
+
+        .sidebar .section+.section {
+            margin-top: 16px;
+        }
+
+        .footer {
+            padding: 12px 28px 24px;
+            border-top: 1px dashed var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: #f8fafc;
+            text-decoration: none;
+            color: var(--ink);
+        }
+
+        .btn:hover {
+            border-color: var(--accent);
+        }
+
+        @media (max-width: 900px) {
+            header {
+                grid-template-columns: 1fr;
+            }
+
+            .contact {
+                grid-template-columns: 1fr;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="resume">
+            <header>
+                <div class="name">
+                    <h1>SUSMITHA NALLAGANCHU</h1>
+                    <p>Systems Engineer · GenAI Developer</p>
+                    <section class="card overview" style="margin-top:12px;">
+                        <h2>Professional Overview</h2>
+                        <div>
+                            I'm a tech enthusiast with hands-on experience in Python, Generative AI, and AWS. Currently
+                            focused on building real-world solutions using prompt engineering, RAG pipelines, and
+                            Agentic AI to explore the cutting-edge potential of LLMs.
+                        </div>
+                    </section>
+                </div>
+                <div class="contact">
+                    <span>📞 6305432774</span>
+                    <a href="mailto:susmitha161218@gmail.com">✉️ susmitha161218@gmail.com</a>
+                    <span>📍 Hyderabad, India</span>
+                    <a href="https://www.linkedin.com/in/susmithanallaganchu/" target="_blank" rel="noopener">🔗
+                        LinkedIn</a>
+                </div>
+            </header>
+
+            <div class="content">
+                <main>
+                    <section class="section work card">
+                        <h2>Work Experience</h2>
+                        <div class="role">Systems Engineer – GENAI Developer</div>
+                        <div class="meta">TCS · 2022 – Present</div>
+                        <ul>
+                            <li>Generative AI & Cloud specialist with 3+ years of experience; contributed to 25+ POCs
+                                across domains.</li>
+                            <li>Build innovative AI solutions using Python and AWS (Lambda, SageMaker, Bedrock,
+                                DynamoDB, S3, EventBridge, EC2).</li>
+                            <li>Design RAG applications, Agentic AI workflows, and work with LLMs (OpenAI, Gemini,
+                                Claude, Titan, Mistral, AI21).</li>
+                            <li>Developed <strong>Atomic News</strong>, a real-time GenAI news summarization tool;
+                                exploring NVIDIA GenAI services.</li>
+                            <li>Won <strong>2nd place</strong> in Air Canada Aviation Hackathon for a GenAI-driven
+                                aviation solution.</li>
+                        </ul>
+                    </section>
+
+                    <section class="section projects card">
+                        <h2>Key Projects</h2>
+
+                        <div class="proj">
+                            <div class="title">ESG Genie – RAG-based ESG Compliance Chatbot</div>
+                            <div class="stack">RAG · Exa Search · LLMs · Internal DB Integration</div>
+                            <div>Built a chatbot for ESG compliance using RAG architecture, combining internal document
+                                retrieval with real-time Exa Search to deliver accurate ESG insights via a
+                                conversational interface.</div>
+                        </div>
+
+                        <div class="proj">
+                            <div class="title">AI-Powered Travel Itinerary Planner</div>
+                            <div class="stack">LangGraph · Claude Sonnet · MCP · Agentic AI</div>
+                            <div>Agentic AI system generating personalized travel itineraries. Orchestrated LLM agents
+                                (flight, hotel, activity) with LangGraph and connected external APIs via MCP servers.
+                            </div>
+                        </div>
+
+                        <div class="proj">
+                            <div class="title">NVIDIA-Based Baggage Damage Detection</div>
+                            <div class="stack">VILA 1.5 · HSV · Python · AWS · GenAI</div>
+                            <div>GenAI system for automatic baggage damage detection using NVIDIA VILA, with HSV
+                                preprocessing and prompt-based logo/damage identification; integrated AWS services for
+                                real-time processing and scalability.</div>
+                        </div>
+                    </section>
+                </main>
+
+                <aside class="sidebar">
+                    <section class="section skills card">
+                        <h2>Skills</h2>
+                        <div class="chips">
+                            <span class="chip">Generative AI</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">AWS</span>
+                            <span class="chip">LLMs</span>
+                            <span class="chip">Agentic AI</span>
+                            <span class="chip">Prompt Engineering</span>
+                            <span class="chip">RAG</span>
+                        </div>
+                    </section>
+
+                    <section class="section edu card">
+                        <h2>Education</h2>
+                        <div class="item">
+                            <div class="school">B.Tech (CSE), 2018–2022</div>
+                            <div>Sri Vasavi Institute of Engineering & Technology · CGPA: 8.0</div>
+                        </div>
+                        <div class="item">
+                            <div class="school">Intermediate, 2016–2018</div>
+                            <div>R.K Junior College · CGPA: 9.5</div>
+                        </div>
+                        <div class="item">
+                            <div class="school">School, 2016</div>
+                            <div>ZPHS · CGPA: 9.2</div>
+                        </div>
+                    </section>
+
+                    <section class="section awards card">
+                        <h2>Awards</h2>
+                        <div>Secured second prize in the I3 Aviation Hackathon for pioneering the GenAI concept, an
+                            Intelligent MRO suite.</div>
+                    </section>
+
+                    <section class="section certs card">
+                        <h2>Certificates</h2>
+                        <ul>
+                            <li>Associate Cloud Engineer</li>
+                            <li>Generative AI Fundamentals</li>
+                        </ul>
+                    </section>
+                </aside>
+            </div>
+
+            <div class="footer">
+                <a class="btn"
+                    href="mailto:susmitha161218@gmail.com?subject=Interview%20Opportunity%20for%20GenAI%20Developer">Contact
+                    Me</a>
+                <a class="btn" href="#" onclick="window.print()">Print / Save as PDF</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
